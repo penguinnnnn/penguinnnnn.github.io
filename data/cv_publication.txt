@@ -117,6 +117,12 @@
 \begin{rSection}{Preprint Papers}
 \begin{etaremune}
 
+    \item Man Ho Lam, Chaozheng Wang \faEnvelopeO, Zongjie Li, Ting Peng, Yulun Wu, Hange Liu, \textbf{Jen-tse Huang}, Terry Yue Zhuo, Michael R. Lyu, 2026. ReleaseSynth: Scaling Data from Software Evolution for Long-Horizon Coding Agents. \href{https://arxiv.org/abs/2612.01824}{\textit{arXiv Preprint: 2612.01824}}
+
+    \item Heli Qi, Minghao Liu, Jiarui Liu, Jingzhe Ding, Qingcheng Zeng, Weijia Zhang, Yunze Xiao, Yuchen Wu, Bing Zhao, \textbf{Jen-tse Huang}, Stephen Huang, Zhijing Jin, Eli Cheung, Mona Diab, Weihao Xuan, 2026. NL2Repo-Pro: Benchmarking Multilingual Production-Scale Library Development Feature by Feature. \href{https://arxiv.org/abs/2611.38050}{\textit{arXiv Preprint: 2611.38050}}
+
+    \item Zeqi Zhou, Minghao Liu, Jiarui Liu, Qingcheng Zeng, Rui Yang, Tianyu Liu, Zetao Yang, Wenqiang Zu, Enduo Zhao, Heng-Jui Chang, Lun-Hsin Kuo, Meng-Fu Chen, Haokai Zhao, Weijia Zhang, \textbf{Jen-tse Huang}, Stephen Huang, Eli Cheung, Zhijing Jin, Mona Diab, Weihao Xuan, 2026. REE: A Scientific Research Entrance Exam for AI Agents. \href{https://arxiv.org/abs/2611.34646}{\textit{arXiv Preprint: 2611.34646}}
+
     \item Peidi Dong, Yunze Xiao, Yu-Lin Tsai, Yichen Zheng, Heyuan Huang, Weihao Xuan, Mark Dredze, \textbf{Jen-tse Huang}, 2026. Before You Continue: Evaluating Time-Sensitive Safety Awareness in Conversational Assistants. \href{https://arxiv.org/abs/2611.06839}{\textit{arXiv Preprint: 2611.06839}}
 
     \item Jingyu Xiao, Dasen Dai, Yuxuan Wan, \textbf{Jen-tse Huang}, Yintong Huo \faEnvelopeO, Hongyu Zhang, Michael R. Lyu, 2026. InterWebCoder: Learning Interactive Webpage Generation from Executable Tests via Reinforcement Learning. \href{https://arxiv.org/abs/2610.28610}{\textit{arXiv Preprint: 2610.28610}}
