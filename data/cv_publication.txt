@@ -117,6 +117,8 @@
 \begin{rSection}{Preprint Papers}
 \begin{etaremune}
 
+    \item Yushan Wei, Yimeng Chen \faEnvelopeO, \textbf{Jen-tse Huang}, Jurgen Schmidhuber, 2026. PATHOS: Evaluating Emotional Narration in LLM-Generated Long-Form News. \href{https://arxiv.org/abs/2612.10880}{\textit{arXiv Preprint: 2612.10880}}
+
     \item Man Ho Lam, Chaozheng Wang \faEnvelopeO, Zongjie Li, Ting Peng, Yulun Wu, Hange Liu, \textbf{Jen-tse Huang}, Terry Yue Zhuo, Michael R. Lyu, 2026. ReleaseSynth: Scaling Data from Software Evolution for Long-Horizon Coding Agents. \href{https://arxiv.org/abs/2612.01824}{\textit{arXiv Preprint: 2612.01824}}
 
     \item Heli Qi, Minghao Liu, Jiarui Liu, Jingzhe Ding, Qingcheng Zeng, Weijia Zhang, Yunze Xiao, Yuchen Wu, Bing Zhao, \textbf{Jen-tse Huang}, Stephen Huang, Zhijing Jin, Eli Cheung, Mona Diab, Weihao Xuan, 2026. NL2Repo-Pro: Benchmarking Multilingual Production-Scale Library Development Feature by Feature. \href{https://arxiv.org/abs/2611.38050}{\textit{arXiv Preprint: 2611.38050}}
